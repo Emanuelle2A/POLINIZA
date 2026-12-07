@@ -1,0 +1,15 @@
+COMO COLOCAR O POLINIZA NO AR COM O GITHUB PAGES (grátis)
+
+1. Extraia este arquivo .zip no seu computador (o GitHub não abre .zip sozinho).
+2. Crie uma conta em github.com (de preferência uma conta da equipe).
+3. Clique em "New repository". Nome sugerido: poliniza. Marque "Public" e crie.
+4. Na página do repositório, clique em "uploading an existing file" (ou Add file > Upload files).
+5. Arraste para lá o arquivo index.html e a pasta "arquivos" (não precisa enviar este LEIA-ME). Clique em "Commit changes".
+6. Vá em Settings > Pages. Em "Build and deployment", escolha "Deploy from a branch", branch "main", pasta "/ (root)" e clique em Save.
+7. Espere 1 a 2 minutos. O endereço aparece na mesma tela e será parecido com:
+   https://NOME-DA-CONTA.github.io/poliniza/
+
+Para atualizar o site depois: envie um novo index.html para o repositório, no mesmo lugar.
+Endereço próprio (ex.: poliniza.com.br): Settings > Pages > Custom domain (é preciso comprar o domínio).
+
+Obs.: nesta versão os botões de baixar são links comuns (funcionam para qualquer visitante) e o formulário interno não existe; a seção "Contribua" mostra o contato da organização.
